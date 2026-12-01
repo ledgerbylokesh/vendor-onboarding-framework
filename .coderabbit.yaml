@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+reviews:
+  profile: chill
+  auto_review:
+    enabled: true
+    drafts: false
+  auto_approvals:
+    enabled: false
+  path_filters:
+    - "!dist/**"
+    - "!coverage/**"
+  path_instructions:
+    - path: "src/**/*.ts"
+      instructions: >
+        Check runtime validation, deterministic currency precision and dates,
+        duplicate and conflict handling, reconciliation, and explicit errors.
+        Check CSV injection, credential handling, pagination and network
+        boundaries. Keep live writes out of all integrations.
+    - path: "tests/**"
+      instructions: Check offline coverage for failure, retry and boundary cases.
+    - path: "sample-data/**"
+      instructions: Require fictional data with no credentials or personal identifiers.
+    - path: ".github/workflows/**"
+      instructions: Require immutable action pins and read-only permissions.

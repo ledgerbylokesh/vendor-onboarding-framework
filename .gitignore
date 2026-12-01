@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+out/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.bundle
+*.msapp
+*.zip
+*.log
+.DS_Store
