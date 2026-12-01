@@ -1,0 +1,17 @@
+{
+  "VendorRequestRegister": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "RequestKey": "REQ-001",
+          "Company": "FIC-A",
+          "PartyCode": "PARTY-031",
+          "Revision": 0,
+          "Status": "Submitted",
+          "EvidenceStatus": "Pending"
+        }
+      }
+    ]
+  }
+}

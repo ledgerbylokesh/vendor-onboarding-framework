@@ -1,0 +1,6 @@
+[
+ {"id":"REQ-001","company":"FIC-A","party":"PARTY-031","kind":"New"},
+ {"id":"REQ-002","company":"FIC-B","party":"PARTY-015","kind":"Extension"},
+ {"id":"REQ-003","company":"FIC-A","party":"PARTY-015","kind":"Tax update"},
+ {"id":"REQ-004","company":"FIC-B","party":"PARTY-027","kind":"Bank update"}
+]

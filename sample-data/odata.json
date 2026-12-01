@@ -1,0 +1,2 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoVendorDirectory",
+ "value":[{"company":"FIC-A","party":"PARTY-015"},{"company":"FIC-B","party":"PARTY-027"}]}

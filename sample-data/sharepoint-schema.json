@@ -1,0 +1,21 @@
+{
+  "VendorRequestRegister": {
+    "key": "RequestKey",
+    "select": [
+      "RequestKey",
+      "Company",
+      "PartyCode",
+      "Revision",
+      "Status",
+      "EvidenceStatus"
+    ],
+    "fields": {
+      "RequestKey": "string",
+      "Company": "string",
+      "PartyCode": "string",
+      "Revision": "number",
+      "Status": "string",
+      "EvidenceStatus": "string"
+    }
+  }
+}
